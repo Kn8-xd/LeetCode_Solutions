@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Kn8-xd/LeetCode_Solutions/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Kn8-xd/LeetCode_Solutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3668-restore-finishing-order](https://github.com/Kn8-xd/LeetCode_Solutions/tree/master/3668-restore-finishing-order) |
+| [3701-compute-alternating-sum](https://github.com/Kn8-xd/LeetCode_Solutions/tree/master/3701-compute-alternating-sum) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Kn8-xd/LeetCode_Solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Kn8-xd/LeetCode_Solutions/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Hash Table
@@ -492,6 +493,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/Kn8-xd/LeetCode_Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2460-apply-operations-to-an-array](https://github.com/Kn8-xd/LeetCode_Solutions/tree/master/2460-apply-operations-to-an-array) |
 | [2974-minimum-number-game](https://github.com/Kn8-xd/LeetCode_Solutions/tree/master/2974-minimum-number-game) |
+| [3701-compute-alternating-sum](https://github.com/Kn8-xd/LeetCode_Solutions/tree/master/3701-compute-alternating-sum) |
 ## Tree
 |  |
 | ------- |
